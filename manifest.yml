@@ -4,7 +4,7 @@ category: Interactive Apps
 subcategory: Viz
 role: batch_connect
 description: |
-  This app will launch [TensorBoard], [TensorFlow]'s Visualization Toolkit, on [Sherlock].
+  This app will launch [TensorBoard], [TensorFlow]'s Visualization Toolkit. Based on [Stanford Sherlock OOD App configs].
   [TensorBoard]: https://www.tensorflow.org/guide/summaries_and_tensorboard
   [TensorFlow]: https://www.tensorflow.org/
   [Sherlock]: https://www.sherlock.stanford.edu

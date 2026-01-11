@@ -1,4 +1,4 @@
-cluster: "sherlock"
+cluster: "*"
 
 form:
   - auto_modules_py-tensorflow
@@ -15,6 +15,7 @@ attributes:
     label: "Tensorflow version"
     default: false
 
+  # custom attributes unique to this OOD app
   tb_logdir:
     label: "Tensorboard logdir"
     required: true
