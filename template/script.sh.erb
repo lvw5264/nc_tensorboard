@@ -2,13 +2,13 @@
 
 # load modules
 module reset
-module load <%= context.auto_modules_py_tensorflow %>
-<%- unless context.sh_modules.blank? -%>
-module load <%= context.sh_modules %>
+module load <%= context.auto_modules_tensorboard %>
+<%- unless context.nc_modules.blank? -%>
+module load <%= context.nc_modules %>
 <%- end -%>
 
 # set workspace
-cd <%= context.sh_workspace.blank? ? "$HOME" : context.sh_workspace %>
+cd <%= context.nc_workspace.blank? ? "$HOME" : context.nc_workspace %>
 
 # start server
 # start on 127.0.0.1, since TensorBoard doesn't support any kind of authentication

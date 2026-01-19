@@ -1,7 +1,7 @@
 cluster: "*"
 
 form:
-  - auto_modules_py-tensorflow
+  - auto_modules_tensorflow
   - tb_logdir
   - tb_extra_args
 <%- IO.foreach(File.expand_path(File.dirname(__FILE__))+"/../_common/form/form.yml") do |line| %>
@@ -11,8 +11,8 @@ form:
 
 attributes:
 
-  auto_modules_py-tensorflow:
-    label: "Tensorflow version"
+  auto_modules_tensorboard:
+    label: "Tensorboard version"
     default: false
 
   # custom attributes unique to this OOD app

@@ -19,13 +19,13 @@ To use this OOD app, you need to install the following on every node, e.g. to a 
 
 * Tensorboard Installation - Choose one of the following. Using an environment allows dependencies to avoid getting modified by the system, obtain older or newer packages than the system has, and allow multiple versions of tensorboard to be maintained.
     * Python virtualenv
-    * Anaconda Environment
-* Lmod module `py-tensorboard` - This lmod module will then be used to set the command `tensorboard` in the PATH. It can be labeled with different Python + tensorboard versions so some users can downgrade as needed.
+    * Anaconda Environment `tensorboard`
+* Lmod module `tensorboard` - This lmod module will then be used to set the command `tensorboard` in the PATH. You can create different .lua files can be labeled with different Python + tensorboard versions so some users can downgrade as needed.
 
 ### Python virtualenv
 
 ### Anaconda Environment
 
-### `module load py-tensorboard`
+### `module load tensorboard`
 
 There needs to be a python virtualenv, or anaconda environment with tensorboard installed, that we can load through an Lmod module.
