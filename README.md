@@ -21,13 +21,23 @@ To use this OOD app, you need to install the following on every node, e.g. to a 
     * Anaconda Environment `tensorboard`
 * Lmod module `tensorboard` - This lmod module will then be used to set the command `tensorboard` in the PATH. You can create different .lua files can be labeled with different Python + tensorboard versions so some users can downgrade as needed.
 
+### Install twisted to systemwide python
+
+twisted is used to run an initial proxying webserver.
+
+On Fedora/RHEL/Rocky Linux 9:
+
+```
+sudo dnf install python3-twisted
+```
+
 ### Create conda environment for tensorboard
 
 As the owner of the lmod module directory (such as `hpc_test`), run the following commands:
 
 ```
 $ module load conda
-$ conda create -p /data/apps/miniforge/25.11.0/envs/tensorboard conda-forge::tensorboard
+$ conda create -p /data/apps/miniforge/25.11.0/envs/tensorboard
 ```
 
 https://docs.pytorch.org/tutorials/beginner/introyt/tensorboardyt_tutorial.html

@@ -1,10 +1,10 @@
 cluster: "*"
 
 form:
-  - auto_modules_tensorflow
+  - auto_modules_tensorboard
   - tb_logdir
   - tb_extra_args
-<%- IO.foreach(File.expand_path(File.dirname(__FILE__))+"/../_common/form/form.yml") do |line| %>
+<%- IO.foreach(File.expand_path(File.dirname(__FILE__))+"/../nc_common/form/form.yml") do |line| %>
   <%= line %>
 <%- end -%>
 
@@ -24,6 +24,6 @@ attributes:
   tb_extra_args:
     label: "Additional TensorBoard arguments (optional)"
 
-<%- IO.foreach(File.expand_path(File.dirname(__FILE__))+"/../_common/form/attributes.yml") do |line| %>
+<%- IO.foreach(File.expand_path(File.dirname(__FILE__))+"/../nc_common/form/attributes.yml") do |line| %>
   <%= line %>
 <%- end -%>

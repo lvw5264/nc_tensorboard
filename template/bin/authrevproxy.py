@@ -10,8 +10,9 @@
 
 from twisted.internet import reactor, endpoints
 from twisted.web import proxy, server
-from twisted.web.resource import Resource
-from twisted.web.error import ForbiddenResource
+# moved to twisted.web.resource from twisted.web.error
+# https://github.com/stanford-rc/sh_ood-apps/issues/8
+from twisted.web.resource import Resource, ForbiddenResource
 
 import argparse
 import getpass
